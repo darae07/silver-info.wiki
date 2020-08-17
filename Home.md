@@ -1,1 +1,1 @@
-Welcome to the silver-info wiki!
+프로젝트 진행을 위한 문서가 작성되어 있습니다.
